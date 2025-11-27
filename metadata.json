@@ -1,0 +1,7 @@
+{
+  "name": "Aru's Gym - Hyderabad",
+  "description": "Premium fitness center in Hyderabad featuring Rita, our multilingual AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
